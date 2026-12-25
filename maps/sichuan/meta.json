@@ -1,0 +1,74 @@
+{
+  "id": "sichuan",
+  "identity": { "dynasty": "明", "dynastyYear": "万历十年", "year": 1582, "province": "四川" },
+  "display": {
+    "title": "四川 · 明万历十年舆图",
+    "seal": "蜀",
+    "brand": "蜀地舆图",
+    "date": "明 · 万历十年（1582年）",
+    "h1": "四川",
+    "subtitle": "四川府州县与水系 · 附成都府附近详图",
+    "mapTitle": "四川舆图",
+    "svgTitle": "明万历十年四川地图及成都府附近详图",
+    "svgDesc": "选择索引结果可高亮地名或河道。方向键平移，按加号或减号缩放，Home 查看全图。",
+    "readoutDefault": "四川全图",
+    "resetAria": "返回四川全图",
+    "historySeries": "明史 · 地理志",
+    "legendDynasty": "明代地名",
+    "legendPlaceExample": "府",
+    "historyFallback": "这个图签暂无已核对的《明史·地理志》条目。",
+    "footer": "据所附地图重绘。地名定位沿用图幅坐标，河道和界线的细节按原图清晰度做了简化。点选右下角的「成都府附近」图签可打开详图。《明史》条目涉及明代不同年份的沿革。"
+  },
+  "presets": [
+    { "id": "all", "label": "四川全图" },
+    { "id": "main", "label": "川中近景" },
+    { "id": "detail", "label": "成都详图" }
+  ],
+  "sheetNames": { "main": "四川主图", "detail": "成都详图" },
+  "geometry": {
+    "reference": { "width": 1474, "height": 2048 },
+    "area": { "left": 8, "top": 1, "right": 1470, "bottom": 2047 },
+    "inset": { "left": 828, "top": 1537, "right": 1465, "bottom": 2042 },
+    "cityCenter": { "x": 696, "y": 867 }
+  },
+  "historySource": {
+    "urlTemplate": "https://zh.wikisource.org/zh-hans/明史/卷{volume}#{section}",
+    "validVolumes": ["42", "43", "44", "46"],
+    "anchors": {
+      "42": { "兴安州": "興安州", "凤翔府": "鳳翔府", "宁羌州": "寧羌州", "巩昌府": "鞏昌府", "汉中府": "漢中府", "阶州": "階州" },
+      "43": { "东川军民府": "東川軍民府", "乌撒军民府": "烏撒軍民府", "乌蒙军民府": "烏蒙軍民府", "保宁府": "保寧府", "剑州": "劍州", "叙州府": "敘州府", "四川等处承宣布政使司": "四川等處承宣布政使司", "天全六番招讨司元六番招讨司": "天全六番招討司元六番招討司", "崇庆州": "崇慶州", "广安州": "廣安州", "松潘卫": "松潘衛", "永宁宣抚司": "永寧宣撫司", "汉州": "漢州", "泸州": "瀘州", "简州": "簡州", "绵州": "綿州", "达州": "達州", "遵义军民府": "遵義軍民府", "重庆府": "重慶府", "镇雄府": "鎮雄府", "顺庆府": "順慶府", "马湖府": "馬湖府", "龙安府": "龍安府" },
+      "44": { "施州卫军民指挥使司": "施州衛軍民指揮使司", "郧阳府": "鄖陽府" },
+      "46": { "云南府": "雲南府", "姚安军民府": "姚安軍民府", "寻甸府": "尋甸府", "广西府": "廣西府", "铜仁府": "銅仁府", "镇远府": "鎮遠府" }
+    }
+  },
+  "sheet": {
+    "background": { "x": 9, "y": 3, "width": 1461, "height": 2043 },
+    "atlasFrame": { "x": 32, "y": 8, "width": 1431, "height": 2032 },
+    "coordBorder": "M60 28H1449V2023H60Z M65 33H1444V2019H65Z",
+    "insetFrames": [
+      { "x": 833, "y": 1540, "width": 630, "height": 500 },
+      { "x": 840, "y": 1546, "width": 609, "height": 475 }
+    ]
+  },
+  "trace": {
+    "referenceSize": [1474, 2048],
+    "reference": {
+      "validMain": { "xMin": 7, "xMax": 1449, "yMin": 28, "yMax": 2026, "cutX": 832, "cutY": 1538 },
+      "validDetail": { "xMin": 839, "xMax": 1448, "yMin": 1544, "yMax": 2018, "cutX": 1272, "cutY": 1933 },
+      "grid": {
+        "mainHorizontal": { "intercepts": [226, 416, 613, 808, 1009, 1203, 1399, 1596, 1794, 1995], "start": 61, "end": 1446, "splitEnd": 831, "splitThreshold": 1530, "slopeRange": [-0.165, -0.083], "slopeStep": 0.004, "offset": 16 },
+        "mainVertical": { "intercepts": [168, 329, 490, 650, 813, 975, 1136, 1296], "start": 31, "end": 2020, "splitEnd": 1534, "splitThreshold": 635, "slopeRange": [0.092, 0.171], "slopeStep": 0.003, "offset": 14 },
+        "detailHorizontal": { "intercepts": [1669, 1826, 1987], "start": 840, "end": 1443, "slopeRange": [-0.014, 0.018], "slopeStep": 0.002, "offset": 9 },
+        "detailVertical": { "intercepts": [972, 1133, 1290, 1431], "start": 1545, "end": 2014, "slopeRange": [-0.009, 0.019], "slopeStep": 0.002, "offset": 11 }
+      }
+    },
+    "regions": {
+      "mainDomain": { "xMin": 7, "xMax": 1455, "yMin": 28, "yMax": 2026, "cutX": 832, "cutY": 1538 },
+      "detailDomain": { "xMin": 841, "xMax": 1447, "yMin": 1546, "yMax": 2019, "cutX": 1270, "cutY": 1932 },
+      "breaksInInk": [[788, 820, 4], [343, 1684, 15]],
+      "detailSeparationSeeds": [[1177, 1747], [1047, 1965], [865, 1874]],
+      "areaMin": 2100, "areaMax": 156000,
+      "minPolygonArea": 55, "expandDistance": 9, "barrierIterations": 10
+    }
+  }
+}

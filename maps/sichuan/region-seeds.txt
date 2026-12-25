@@ -1,0 +1,24 @@
+# 类别|图幅|名称|位于原图可见分区内的一点 x,y
+fu|main|成都府|460,823
+fu|main|保宁府|764,612
+fu|main|顺庆府|778,764
+fu|main|重庆府|875,993
+fu|main|叙州府|589,1193
+fu|main|龙安府|504,475
+fu|main|夔州府|1285,635
+fu|main|马湖府|410,1285
+fu|main|乌蒙府|457,1429
+fu|main|镇雄府|628,1419
+fu|main|乌撒府|575,1545
+fu|main|东川府|411,1655
+fu|detail|成都府|1177,1747
+zhou|main|嘉定州|411,1075
+zhou|main|雅州|275,1013
+zhou|main|眉州|385,938
+zhou|main|邛州|330,909
+zhou|main|泸州|713,1169
+zhou|main|潼川州|624,727
+zhou|detail|雅州|865,1874
+zhou|detail|眉州|1047,1965
+zhou|detail|邛州|983,1841
+zhou|detail|潼川州|1408,1654

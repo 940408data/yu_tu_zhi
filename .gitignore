@@ -1,0 +1,9 @@
+# 原始扫描（源材料，体积大，不入 git）
+/data/
+
+# 构建产物
+/dist/
+
+# Python
+__pycache__/
+*.pyc

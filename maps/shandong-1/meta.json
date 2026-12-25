@@ -1,0 +1,70 @@
+{
+  "id": "shandong-1",
+  "identity": { "dynasty": "明", "dynastyYear": "万历十年", "year": 1582, "province": "山东" },
+  "display": {
+    "title": "山东 · 明万历十年舆图",
+    "seal": "鲁",
+    "brand": "齐鲁舆图",
+    "date": "明 · 万历十年（1582年）",
+    "h1": "山东",
+    "subtitle": "山东府州县与水系 · 据谭其骧《中国历史地图集》明组图幅「山东一」重绘",
+    "mapTitle": "山东舆图",
+    "svgTitle": "明万历十年山东地图（山东一）",
+    "svgDesc": "选择索引结果可高亮地名或河道。方向键平移，按加号或减号缩放，Home 查看全图。",
+    "readoutDefault": "山东全图",
+    "resetAria": "返回山东全图",
+    "historySeries": "明史 · 地理志",
+    "legendDynasty": "明代地名",
+    "legendPlaceExample": "府",
+    "historyFallback": "这个图签暂无已核对的《明史·地理志》条目。",
+    "footer": "据所附地图重绘。地名定位沿用图幅坐标，河道和界线的细节按原图清晰度做了简化。图中另见北直隶、河南、南直隶与辽东都司相邻部分。《明史》条目涉及明代不同年份的沿革。"
+  },
+  "presets": [
+    { "id": "all", "label": "山东全图" },
+    { "id": "main", "label": "济南近景" }
+  ],
+  "sheetNames": { "main": "山东主图" },
+  "types": { "fu": "府", "zhou": "州", "xian": "县", "water": "河流", "wei": "卫所", "modern": "今地名", "other": "其他" },
+  "geometry": {
+    "reference": { "width": 2048, "height": 1438 },
+    "area": { "left": 25, "top": 28, "right": 2021, "bottom": 1416 },
+    "cityCenter": { "x": 612, "y": 722 },
+    "near": { "desktop": [1280, 860], "mobile": [680, 900] }
+  },
+  "historySource": {
+    "urlTemplate": "https://zh.wikisource.org/zh-hans/明史/卷{volume}#{section}",
+    "validVolumes": ["40", "41", "42"],
+    "anchors": {
+      "40": { "广平府": "廣平府", "河间府": "河間府", "顺德府": "順德府" },
+      "41": { "东平州": "東平州", "东昌府": "東昌府", "临清州": "臨清州", "兖州府": "兗州府", "宁海州": "寧海州", "山东": "山東等處承宣布政使司", "济南府": "濟南府", "济宁州": "濟寧州", "滨州": "濱州", "胶州": "膠州", "莱州府": "萊州府", "辽东都指挥使司": "遼東都指揮使司" },
+      "42": { "归德府": "河南等處承宣布政使司" }
+    }
+  },
+  "sheet": {
+    "background": { "x": 4, "y": 4, "width": 2040, "height": 1430 },
+    "atlasFrame": { "x": 6, "y": 6, "width": 2033, "height": 1424 },
+    "coordBorder": "M25 28H2021V1416H25Z M30 32H2015V1412H30Z",
+    "insetFrames": []
+  },
+  "trace": {
+    "referenceSize": [2048, 1438],
+    "reference": {
+      "validMain": { "xMin": 31, "xMax": 2012, "yMin": 34, "yMax": 1409, "cutX": 3000, "cutY": 3000 },
+      "validDetail": null,
+      "boundaryWidth": 7, "bandDilation": 4, "bandClosing": 6,
+      "grid": {
+        "mainHorizontal": { "intercepts": [61.6, 336.5, 611.9, 889.5, 1173.1], "start": 30, "end": 2012, "slopeRange": [0.02, 0.05], "slopeStep": 0.002, "curveRange": [-2.6e-05, -1.4e-05, 1e-06], "offset": 10 },
+        "mainVertical": { "intercepts": [192, 408, 622, 836, 1052, 1265, 1481, 1697, 1910], "start": 34, "end": 1410, "slopeRange": [-0.04, 0.045], "slopeStep": 0.002, "offset": 10 }
+      }
+    },
+    "regions": {
+      "mainDomain": { "xMin": 31, "xMax": 2012, "yMin": 34, "yMax": 1409, "cutX": 3000, "cutY": 3000 },
+      "detailDomain": null,
+      "breaksInInk": [],
+      "detailSeparationSeeds": [],
+      "areaMin": 3000, "areaMax": 700000,
+      "minPolygonArea": 55, "expandDistance": 9, "barrierIterations": 10,
+      "bandDilation": 6, "waterBarrierMinArea": 20000
+    }
+  }
+}

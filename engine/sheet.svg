@@ -1,0 +1,20 @@
+<defs>
+  <clipPath id="inset-bounds"><!--CLIP-BOUNDS--></clipPath>
+</defs>
+<g class="sheet-content">
+<!--SHEET-BG-->
+<!--ATLAS-FRAME-->
+<!--COORD-BORDER-->
+<!--INSET-FRAMES-->
+<!--VECTOR-->
+<g id="area-highlight" class="area-highlight" aria-hidden="true">
+  <path id="highlight-region" visibility="hidden" fill-rule="evenodd"/>
+  <ellipse id="highlight-locality" visibility="hidden"/>
+</g>
+<!--OVERLAY-->
+<g id="map-labels"></g>
+<g id="selection" class="selection" visibility="hidden" aria-hidden="true">
+  <circle r="15"/><circle r="4.5"/>
+  <text id="selection-name" y="-25" text-anchor="middle"></text>
+</g>
+</g>

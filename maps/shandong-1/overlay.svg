@@ -1,0 +1,15 @@
+<g id="atlas-headings" pointer-events="none">
+  <text x="8" y="13" font-size="10" font-weight="800" fill="#303d34">山东一</text>
+  <g class="frame-number">
+    <text x="104" y="20">1</text><text x="299" y="20">2</text><text x="514" y="20">3</text><text x="728" y="20">4</text><text x="943" y="20">5</text><text x="1156" y="20">6</text><text x="1374" y="20">7</text><text x="1587" y="20">8</text><text x="1802" y="20">9</text><text x="1963" y="20">10</text>
+    <text x="83" y="1427">1</text><text x="259" y="1427">2</text><text x="488" y="1427">3</text><text x="716" y="1427">4</text><text x="943" y="1427">5</text><text x="1172" y="1427">6</text><text x="1400" y="1427">7</text><text x="1628" y="1427">8</text><text x="1856" y="1427">9</text><text x="1983" y="1427">10</text>
+    <text x="17" y="49">①</text><text x="17" y="201">②</text><text x="17" y="475">③</text><text x="17" y="751">④</text><text x="17" y="1033">⑤</text><text x="17" y="1289">⑥</text>
+    <text x="2022" y="47">①</text><text x="2022" y="199">②</text><text x="2022" y="475">③</text><text x="2022" y="748">④</text><text x="2022" y="1026">⑤</text><text x="2022" y="1290">⑥</text>
+  </g>
+  <g class="grid-number">
+    <text x="191" y="23">115°</text><text x="408" y="23">116°</text><text x="620" y="23">117°</text><text x="837" y="23">118°</text><text x="1048" y="23">119°</text><text x="1263" y="23">120°</text><text x="1478" y="23">121°</text><text x="1696" y="23">122°</text><text x="1906" y="23">123°</text>
+    <text x="147" y="1426">115°</text><text x="374" y="1426">116°</text><text x="603" y="1426">117°</text><text x="830" y="1426">118°</text><text x="1057" y="1426">119°</text><text x="1286" y="1426">120°</text><text x="1514" y="1426">121°</text><text x="1740" y="1426">122°</text><text x="1967" y="1426">123°</text>
+    <text x="17" y="63">39°</text><text x="17" y="339">38°</text><text x="17" y="615">37°</text><text x="17" y="891">36°</text><text x="17" y="1164">35°</text>
+    <text x="2032" y="63">39°</text><text x="2032" y="339">38°</text><text x="2032" y="615">37°</text><text x="2032" y="891">36°</text><text x="2032" y="1164">35°</text>
+  </g>
+</g>

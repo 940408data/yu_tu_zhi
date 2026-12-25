@@ -1,0 +1,9 @@
+{
+  "historyMin": 250,
+  "probe": { "place": "成都府", "sheet": "四川主图", "mapSearchSheet": "成都详图", "historyText": "二十五县", "volume": "43", "anchor": "成都府" },
+  "detail": { "place": "郫县", "river": "岷江", "sheet": "成都详图" },
+  "regions": ["顺庆府", "重庆府"],
+  "queries": { "成都府": 2, "渭河": 1, "大邑县": 2, "石柱宣抚司": 1 },
+  "riverRoute": "长江",
+  "waterProbe": { "place": "通江", "historyText": "河流图签" }
+}
